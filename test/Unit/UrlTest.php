@@ -108,8 +108,8 @@ final class UrlTest extends Framework\TestCase
     private static function validValues(): array
     {
         return [
-            'string-https' => 'https://github.com/ergebnis/php-cs-fixer-config',
             'string-http' => 'http://github.com/ergebnis/php-cs-fixer-config',
+            'string-https' => 'https://github.com/ergebnis/php-cs-fixer-config',
         ];
     }
 }
