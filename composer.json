@@ -24,7 +24,7 @@
     "ext-filter": "*"
   },
   "require-dev": {
-    "ergebnis/composer-normalize": "^2.58.0",
+    "ergebnis/composer-normalize": "^2.59.0",
     "ergebnis/data-provider": "^3.8.0",
     "ergebnis/php-cs-fixer-config": "^6.66.0",
     "ergebnis/phpstan-rules": "^2.19.0",
