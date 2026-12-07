@@ -49,23 +49,30 @@ final class HolderTest extends Framework\TestCase
     }
 
     /**
-     * @return \Generator<int, array{0: string}>
+     * @return \Generator<string, array{0: string}>
      */
     public static function provideMultilineValue(): iterable
     {
         $newLineCharacters = [
-            "\n",
-            "\r",
-            "\r\n",
+            'carriage-return' => "\r",
+            'carriage-return-line-feed' => "\r\n",
+            'line-feed' => "\n",
         ];
 
-        foreach ($newLineCharacters as $start) {
-            foreach ($newLineCharacters as $middle) {
-                foreach ($newLineCharacters as $end) {
+        foreach ($newLineCharacters as $startKey => $start) {
+            foreach ($newLineCharacters as $middleKey => $middle) {
+                foreach ($newLineCharacters as $endKey => $end) {
                     /** @var list<string> $words */
                     $words = self::faker()->words();
 
-                    yield [
+                    $key = \sprintf(
+                        'start-%s-middle-%s-end-%s',
+                        $startKey,
+                        $middleKey,
+                        $endKey,
+                    );
+
+                    yield $key => [
                         \sprintf(
                             '%s%s%s',
                             $start,
