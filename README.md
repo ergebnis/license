@@ -80,7 +80,7 @@ return Config::create()
     ]);
 ```
 
-:bulb: Also take a look at [`.php-cs-fixer.php`](.php-cs-fixer.php) of this project.
+💡 Also take a look at [`.php-cs-fixer.php`](.php-cs-fixer.php) of this project.
 
 Here's an example of a `.php-cs-fixer.php` file for a closed-source project using the [`None`](src/Type/None.php) license type:
 
@@ -166,7 +166,7 @@ jobs:
           GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
 ```
 
-:bulb: See [`crontab.guru`](https://crontab.guru) if you need help scheduling the workflow.
+💡 See [`crontab.guru`](https://crontab.guru) if you need help scheduling the workflow.
 
 Note that pull requests opened or commits pushed by GitHub Actions will not trigger a build. As an alternative, you can set up a bot user:
 
@@ -196,7 +196,7 @@ The following license types are currently available:
 - [`Ergebnis\License\Type\MIT`](src/Type/MIT.php)
 - [`Ergebnis\License\Type\None`](src/Type/None.php)
 
-:bulb: Need a different license type? Feel free to open a pull request!
+💡 Need a different license type? Feel free to open a pull request!
 
 ## Changelog
 
