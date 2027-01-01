@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * Copyright (c) 2020-2027 Andreas Möller
+ * Copyright (c) 2020 Andreas Möller
  *
  * For the full copyright and license information, please view
  * the LICENSE.md file that was distributed with this source code.
@@ -13,7 +13,6 @@ declare(strict_types=1);
 
 use Ergebnis\License;
 use Ergebnis\License\Holder;
-use Ergebnis\License\Range;
 use Ergebnis\License\Type;
 use Ergebnis\License\Url;
 use Ergebnis\License\Year;
@@ -22,10 +21,7 @@ use PhpCsFixer\Finder;
 
 $license = Type\MIT::markdown(
     __DIR__ . '/LICENSE.md',
-    Range::since(
-        Year::fromString('2020'),
-        new DateTimeZone('UTC'),
-    ),
+    Year::fromString('2020'),
     Holder::fromString('Andreas Möller'),
     Url::fromString('https://github.com/ergebnis/license'),
 );
